@@ -1,0 +1,44 @@
+name: Find original VALTEC pipe STEP
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/valtec-pipe-source.yml'
+permissions:
+  contents: read
+jobs:
+  locate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Probe manufacturer sources and inspect ZIP directory
+        run: |
+          python -m pip install -q remotezip
+          python - <<'PY'
+          import requests, zipfile, io, re
+          from remotezip import RemoteZip
+          headers={'User-Agent':'Mozilla/5.0','Referer':'https://valtec.ru/'}
+          urls=['https://valtec.ru/document/technical/drawing/VTp.700.0020/stp.zip','https://old.valtec.ru/document/technical/drawing/VTp.700.0020/stp.zip']
+          for url in urls:
+              try:
+                  with requests.get(url,headers=headers,stream=True,timeout=20) as r:
+                      first=next(r.iter_content(16),b'')
+                      print('DIRECT',r.status_code,r.headers.get('Content-Type'),r.headers.get('Content-Length'),url,repr(first))
+                      if first.startswith(b'PK') and int(r.headers.get('Content-Length') or 0)<100_000_000:
+                          data=first+b''.join(r.iter_content(65536)) if False else requests.get(url,headers=headers,timeout=45).content
+                          with zipfile.ZipFile(io.BytesIO(data)) as z:
+                              for n in z.namelist(): print('DIRECT ENTRY',n)
+              except Exception as e: print('DIRECT ERROR',str(e))
+          url='https://valtec.ru/document/technical/drawing/_drawing_zip/Stp.zip?6b1c0f7c7e944='
+          try:
+              with requests.get(url,headers={**headers,'Range':'bytes=-65536'},stream=True,timeout=25) as r:
+                  print('ARCHIVE RANGE',r.status_code,r.headers.get('Content-Range'),r.headers.get('Accept-Ranges'))
+                  if r.status_code!=206: raise RuntimeError('Server does not support bounded ZIP directory inspection')
+              with RemoteZip(url,headers=headers,timeout=30) as z:
+                  names=z.namelist()
+                  matches=[n for n in names if re.search(r'700[._ -]*0020',n,re.I)]
+                  print('ARCHIVE ENTRIES',len(names),'PIPE MATCHES',len(matches))
+                  for n in matches: print('PIPE ENTRY',n)
+                  if not matches: print('No matching article in archive directory')
+          except Exception as e: print('ARCHIVE ERROR',str(e))
+          PY
