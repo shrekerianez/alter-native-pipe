@@ -1,0 +1,61 @@
+name: Locate RTP ALPHA 28200 BIM
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/rtp-alpha-source.yml'
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Inspect manufacturer archive
+        run: |
+          python -m pip install -q requests beautifulsoup4
+          python - <<'PY'
+          import requests, re, zipfile, io, urllib.parse
+          from bs4 import BeautifulSoup
+          url='https://rtp.ru/information/designers/'
+          s=requests.Session()
+          s.headers.update({'User-Agent':'Mozilla/5.0','Referer':url})
+          r=s.get(url,timeout=25);r.raise_for_status()
+          soup=BeautifulSoup(r.content,'html.parser')
+          candidates=[]
+          for tag in soup.find_all(string=re.compile('Для водоснабжения',re.I)):
+              node=tag.parent
+              for _ in range(5):
+                  print('WATER BLOCK',str(node)[:4000])
+                  for child in [node]+list(node.find_all(True)):
+                      for k,v in child.attrs.items():
+                          if isinstance(v,str) and re.search(r'\.(zip|rar|7z)(\?|$)',v,re.I):
+                              candidates.append(urllib.parse.urljoin(url,v))
+                  if candidates: break
+                  if not node.parent: break
+                  node=node.parent
+          if not candidates:
+              for v in re.findall(r'["\x27]([^"\x27<>]+\.(?:zip|rar|7z)(?:\?[^"\x27<>]*)?)["\x27]',r.text,re.I):
+                  print('ARCHIVE CANDIDATE',v)
+          for u in dict.fromkeys(candidates):
+              print('DOWNLOAD',u)
+              with s.get(u,stream=True,timeout=45) as resp:
+                  resp.raise_for_status()
+                  b=bytearray()
+                  for chunk in resp.iter_content(65536):
+                      b.extend(chunk)
+                      if len(b)>80_000_000: raise RuntimeError('Archive exceeds inspection limit')
+              print('ARCHIVE BYTES',len(b),repr(b[:8]))
+              if not zipfile.is_zipfile(io.BytesIO(b)): continue
+              with zipfile.ZipFile(io.BytesIO(b)) as z:
+                  print('ENTRY COUNT',len(z.infolist()))
+                  for f in z.infolist():
+                      print('ENTRY',repr(f.filename),f.file_size)
+                      if not f.is_dir() and f.filename.lower().endswith(('.txt','.csv','.xml','.json','.ifc')) and f.file_size<10_000_000:
+                          data=z.read(f)
+                          for enc in ['utf-8-sig','utf-16','cp1251']:
+                              try: txt=data.decode(enc)
+                              except UnicodeError: continue
+                              for line in txt.splitlines():
+                                  if re.search(r'\b28200\b',line): print('ARTICLE MATCH',repr(f.filename),line[:1000])
+          PY
