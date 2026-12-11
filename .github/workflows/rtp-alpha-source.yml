@@ -37,6 +37,7 @@ jobs:
           if not candidates:
               for v in re.findall(r'["\x27]([^"\x27<>]+\.(?:zip|rar|7z)(?:\?[^"\x27<>]*)?)["\x27]',r.text,re.I):
                   print('ARCHIVE CANDIDATE',v)
+          candidates=['https://rtp.ru/upload/iblock/9da/6oulwdqg4rcj9sxgx54ligzzoe9o8apa.zip']
           for u in dict.fromkeys(candidates):
               print('DOWNLOAD',u)
               with s.get(u,stream=True,timeout=45) as resp:
