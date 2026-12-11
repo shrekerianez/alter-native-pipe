@@ -1,0 +1,62 @@
+name: Prepare VALTEC elbow 20 CAD
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/valtec-elbow-build.yml'
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 7
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Download verified manufacturer archive
+        run: |
+          curl --fail --location --retry 1 --connect-timeout 15 --max-time 90 --user-agent 'Mozilla/5.0' --referer 'https://valtec.ru/' 'https://valtec.ru/document/technical/drawing/VTp.751.0/stp.zip?6b1b120f64930=' -o /tmp/valtec.zip
+          unzip -p /tmp/valtec.zip stp/VTp.751.0.020.stp > /tmp/elbow20.stp
+          grep -q '^ISO-10303-21;' /tmp/elbow20.stp
+      - name: Tessellate original STEP in millimeters
+        run: |
+          mkdir -p /tmp/cad-build cad
+          cd /tmp/cad-build
+          npm install --no-audit --no-fund occt-import-js@0.0.23
+          cat > convert.cjs <<'JS'
+          const fs = require('fs');
+          const crypto = require('crypto');
+          (async()=>{
+            const bytes = fs.readFileSync('/tmp/elbow20.stp');
+            const occt = await require('occt-import-js')();
+            const result = occt.ReadStepFile(new Uint8Array(bytes), {linearUnit:'millimeter',linearDeflectionType:'absolute_value',linearDeflection:0.15,angularDeflection:0.25});
+            if(!result.success || !result.meshes?.length) throw Error('No CAD geometry');
+            const lo=[Infinity,Infinity,Infinity],hi=[-Infinity,-Infinity,-Infinity];
+            let total=0;
+            const meshes=result.meshes.map(m=>{
+              const p=Array.from(m.attributes.position.array),i=Array.from(m.index.array),n=m.attributes.normal?Array.from(m.attributes.normal.array):null;
+              if(!p.length || p.length%3 || !i.length || i.length%3 || !p.every(Number.isFinite) || i.some(j=>!Number.isInteger(j)||j<0||j>=p.length/3))throw Error('Invalid mesh');
+              for(let j=0;j<p.length;j++){const k=j%3;lo[k]=Math.min(lo[k],p[j]);hi[k]=Math.max(hi[k],p[j])}
+              total+=i.length/3;
+              return {p,i,n,c:m.color?Array.from(m.color).slice(0,3):null};
+            });
+            if(!total||total>180000)throw Error('Unexpected triangle count '+total);
+            const size=hi.map((x,i)=>x-lo[i]);
+            if(size.some(x=>x<=0||x>200))throw Error('Unexpected model bounds '+size);
+            const out={id:'elbow20',name:'VTp.751.0.020.stp',source:'VTp.751.0',sha256:crypto.createHash('sha256').update(bytes).digest('hex'),center:hi.map((x,i)=>(x+lo[i])/2),size,rotation:[0,0,0],offset:[0,0,0],total,meshes};
+            fs.writeFileSync(process.env.GITHUB_WORKSPACE+'/cad/elbow20.json',JSON.stringify(out));
+            console.log('VERIFIED CAD',JSON.stringify({size,total,sha256:out.sha256,meshes:meshes.length}));
+          })().catch(e=>{console.error(e);process.exitCode=1});
+          JS
+          node convert.cjs
+      - name: Record source and commit browser-ready geometry
+        run: |
+          printf '%s\n' 'VALTEC VTp.751.0.020, original manufacturer STEP tessellated with OpenCascade for this personal plumbing design project. Manufacturer: https://valtec.ru/ . Port calibration remains unverified.' > cad/SOURCE.txt
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add cad/elbow20.json cad/SOURCE.txt
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Prepare manufacturer CAD mesh for elbow 20'
+          git push origin HEAD:main
