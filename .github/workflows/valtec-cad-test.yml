@@ -1,0 +1,33 @@
+name: VALTEC CAD download test
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/valtec-cad-test.yml'
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Download manufacturer STEP archive
+        run: |
+          curl --fail --location --retry 1 --connect-timeout 15 --max-time 90 --user-agent 'Mozilla/5.0' --referer 'https://valtec.ru/' 'https://valtec.ru/document/technical/drawing/VTp.751.0/stp.zip?6b1b120f64930=' -o /tmp/valtec.zip
+      - name: Verify original ZIP and identify 20 mm STEP
+        run: |
+          python - <<'PY'
+          import zipfile, re, pathlib
+          with zipfile.ZipFile('/tmp/valtec.zip') as z:
+              names=[n for n in z.namelist() if n.lower().endswith(('.stp','.step'))]
+              print('STEP files:', len(names))
+              for n in names: print(repr(n))
+              def key(n): return re.sub('[^a-z0-9]','',pathlib.PurePosixPath(n).stem.lower())
+              matches=[n for n in names if 'vtp7510020' in key(n)]
+              if len(matches)!=1:
+                  raise SystemExit('Expected one exact 20 mm article; see file names above.')
+              data=z.read(matches[0])
+              if not data.lstrip().startswith(b'ISO-10303-21'):
+                  raise SystemExit('File does not contain expected STEP header')
+              print('Verified original STEP:', matches[0], len(data), 'bytes')
+          PY
