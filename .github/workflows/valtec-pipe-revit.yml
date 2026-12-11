@@ -1,0 +1,30 @@
+name: Inspect original VALTEC Revit pipe library
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/valtec-pipe-revit.yml'
+permissions:
+  contents: read
+jobs:
+  inspect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Download original manufacturer BIM archive
+        run: |
+          curl --fail --location --retry 1 --connect-timeout 15 --max-time 60 --user-agent 'Mozilla/5.0' --referer 'https://valtec.ru/' 'https://valtec.ru/document/technical/drawing/VTp.700.0020/Revit.zip?6b1c068f29bb2=' -o /tmp/valtec-revit.zip
+      - name: Verify source and identify native formats
+        run: |
+          python - <<'PY'
+          import zipfile, hashlib, pathlib
+          p=pathlib.Path('/tmp/valtec-revit.zip')
+          print('SOURCE SHA256',hashlib.sha256(p.read_bytes()).hexdigest(), 'BYTES',p.stat().st_size)
+          with zipfile.ZipFile(p) as z:
+              for f in z.infolist():
+                  print('BIM ENTRY',repr(f.filename),f.file_size)
+                  if f.filename.lower().endswith(('.rvt','.rfa','.ifc','.dwg','.sat','.stp','.step','.txt','.csv','.xml')):
+                      with z.open(f) as s: b=s.read(256)
+                      print('HEADER',repr(b[:80]))
+              print('ZIP VERIFIED')
+          PY
