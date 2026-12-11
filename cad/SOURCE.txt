@@ -1,0 +1,1 @@
+VALTEC VTp.751.0.020, original manufacturer STEP tessellated with OpenCascade for this personal plumbing design project. Manufacturer: https://valtec.ru/ . Port calibration remains unverified.
