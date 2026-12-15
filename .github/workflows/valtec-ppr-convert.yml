@@ -1,0 +1,93 @@
+name: Convert VALTEC PP-R STEP library
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/valtec-ppr-convert.yml'
+permissions:
+  contents: read
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download official archives and identify exact SKUs
+        run: |
+          python -m pip install -q requests
+          python - <<'PY'
+          import requests, zipfile, io, json, pathlib, re, hashlib, concurrent.futures
+          catalog=json.loads(pathlib.Path('cad/valtec-catalog.json').read_text())
+          root=pathlib.Path('step-input');root.mkdir(exist_ok=True)
+          norm=lambda s: re.sub(r'[^a-z0-9]','',s.lower())
+          def extract(row):
+              out=[];errors=[]; url=row['links'].get('step')
+              if not url:return out,errors
+              try:
+                  with requests.get(url,headers={'User-Agent':'Mozilla/5.0','Referer':row['url']},stream=True,timeout=(15,50)) as r:
+                      r.raise_for_status();b=bytearray()
+                      for chunk in r.iter_content(65536):
+                          b.extend(chunk)
+                          if len(b)>60_000_000:raise ValueError('archive too large')
+                  if zipfile.is_zipfile(io.BytesIO(b)):
+                      with zipfile.ZipFile(io.BytesIO(b)) as z:
+                          files=[x for x in z.infolist() if x.filename.lower().endswith(('.stp','.step')) and x.file_size<=25_000_000]
+                          for v in row['variants']:
+                              key=norm(v['sku'])
+                              matches=[f for f in files if norm(pathlib.PurePosixPath(f.filename).stem)==key]
+                              if len(matches)!=1:
+                                  errors.append({'sku':v['sku'],'reason':'no exact unique STEP filename'});continue
+                              raw=z.read(matches[0]); p=root/(v['sku']+'.step');p.write_bytes(raw)
+                              out.append({**v,'series':row['series'],'title':row['title'],'source':url,'name':matches[0].filename,'file':str(p),'sha256':hashlib.sha256(raw).hexdigest()})
+                  elif bytes(b[:32]).lstrip().startswith(b'ISO-10303-21') and len(row['variants'])==1:
+                      v=row['variants'][0];p=root/(v['sku']+'.step');p.write_bytes(b)
+                      out.append({**v,'series':row['series'],'title':row['title'],'source':url,'name':p.name,'file':str(p),'sha256':hashlib.sha256(b).hexdigest()})
+                  else: raise ValueError('not ZIP or unambiguous single STEP')
+              except Exception as e: errors.append({'series':row['series'],'reason':str(e)})
+              return out,errors
+          rows=[];errors=[]
+          with concurrent.futures.ThreadPoolExecutor(max_workers=3) as pool:
+              for a,b in pool.map(extract,catalog['series']):rows+=a;errors+=b
+          pathlib.Path('step-input/index.json').write_text(json.dumps({'rows':rows,'errors':errors},ensure_ascii=False))
+          print('EXACT STEP FILES',len(rows),'UNMATCHED',len(errors))
+          if not rows:raise RuntimeError('No exact STEP models obtained')
+          PY
+      - name: Convert original STEP geometry in millimeters
+        run: |
+          npm install --no-save --ignore-scripts occt-import-js@0.0.23
+          mkdir -p valtec-models
+          cat > /tmp/convert-valtec.cjs <<'JS'
+          const fs=require('fs'),path=require('path');
+          const init=require(path.resolve('node_modules/occt-import-js'));
+          (async()=>{
+            const occt=await init();
+            const index=JSON.parse(fs.readFileSync('step-input/index.json','utf8'));
+            const models=[],errors=index.errors;
+            for(const v of index.rows){
+              try{
+                const result=occt.ReadStepFile(new Uint8Array(fs.readFileSync(v.file)),{linearUnit:'millimeter',linearDeflectionType:'absolute_value',linearDeflection:0.15,angularDeflection:0.25});
+                if(!result.success||!result.meshes?.length)throw Error('STEP conversion failed');
+                const lo=[Infinity,Infinity,Infinity],hi=[-Infinity,-Infinity,-Infinity];let total=0;
+                const meshes=result.meshes.map(x=>{
+                  const p=Array.from(x.attributes.position.array),i=Array.from(x.index.array),n=x.attributes.normal?Array.from(x.attributes.normal.array):null;
+                  total+=i.length/3;
+                  if(p.length%3||i.length%3||i.some(j=>!Number.isInteger(j)||j<0||j>=p.length/3))throw Error('invalid triangle index');
+                  for(let j=0;j<p.length;j++){if(!Number.isFinite(p[j]))throw Error('invalid vertex');let k=j%3;lo[k]=Math.min(lo[k],p[j]);hi[k]=Math.max(hi[k],p[j]);p[j]=Math.round(p[j]*10000)/10000}
+                  return {p,i,n:n&&n.length===p.length?n.map(x=>Math.round(x*10000)/10000):null,c:x.color?Array.from(x.color).slice(0,3):null};
+                });
+                if(total<=0||total>180000||!lo.every(Number.isFinite)||!hi.every(Number.isFinite))throw Error('geometry outside mobile limits');
+                const file=v.sku+'.json';
+                const model={id:'valtec:'+v.sku,sku:v.sku,name:v.name,title:v.title,sizeLabel:v.size,source:v.source,sha256:v.sha256,meshes,center:lo.map((x,i)=>(x+hi[i])/2),size:lo.map((x,i)=>hi[i]-x),rotation:[0,0,0],offset:[0,0,0],total,portsVerified:false};
+                fs.writeFileSync(path.join('valtec-models',file),JSON.stringify(model));models.push({sku:v.sku,file,total,sha256:v.sha256});console.log('CONVERTED',v.sku,total);
+              }catch(e){errors.push({sku:v.sku,reason:e.message});console.log('FAILED',v.sku,e.message)}
+            }
+            fs.writeFileSync('valtec-models/manifest.json',JSON.stringify({manufacturer:'VALTEC',models,errors},null,2));
+            console.log('RESULT',models.length,'ERRORS',errors.length);if(!models.length)process.exitCode=1;
+          })().catch(e=>{console.error(e);process.exitCode=1});
+          JS
+          node /tmp/convert-valtec.cjs
+      - uses: actions/upload-artifact@v4
+        with:
+          name: valtec-ppr-models
+          path: valtec-models/
+          compression-level: 6
