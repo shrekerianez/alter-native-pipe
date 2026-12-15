@@ -189,6 +189,7 @@ async function placeFactory(row,v,file){
   let m=cadModels.get(id);
   if(!m||file){
    await ensureBundle().catch(()=>{});
+   if(!file&&!publishedManifest?.models.some(x=>x.sku===v.sku))await loadPublishedManifest();
    const item=libraryManifest?.models.find(x=>x.sku===v.sku),remote=publishedManifest?.models.find(x=>x.sku===v.sku);
    if(!file&&remote){if(remote.file!==v.sku+'.json'||!(/^[0-9a-f]{64}$/).test(remote.sha256))throw Error('Некорректная запись модели');const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),25000);try{const res=await fetch(MODEL_BASE+encodeURIComponent(remote.file),{signal:ctrl.signal});if(!res.ok)throw Error('Модель HTTP '+res.status);const raw=await res.text();if(raw.length>25*1024*1024)throw Error('Модель слишком большая');m=JSON.parse(raw);if(m.sha256!==remote.sha256||m.sku!==v.sku)throw Error('Артикул или контрольная сумма не совпали');registerFactory(row,v,m);await cadStore(m);cadModels.set(id,m)}finally{clearTimeout(timer)}}
    else if(!file&&item){m=JSON.parse(new TextDecoder().decode(await zipEntry(libraryBundle,item.file)));if(m.sha256!==item.sha256||m.sku!==v.sku)throw Error('Артикул или контрольная сумма не совпали');registerFactory(row,v,m);await cadStore(m);cadModels.set(id,m)}
