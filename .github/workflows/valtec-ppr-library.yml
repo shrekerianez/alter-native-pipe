@@ -1,0 +1,74 @@
+name: Build VALTEC PPR model inventory
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/valtec-ppr-library.yml'
+permissions:
+  contents: read
+jobs:
+  inventory:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - name: Index official PPR product cards and CAD archives
+        run: |
+          python -m pip install -q requests beautifulsoup4
+          python - <<'PY'
+          import requests, re, json, pathlib, urllib.parse, concurrent.futures
+          from bs4 import BeautifulSoup
+          base='https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/'
+          categories={'Трубы':'polipropilenovye_truby/','Фитинги':'polipropilenovye_fitingi/','Арматура':'armatura_dlya_polipropilenovyh_truboprovodov/'}
+          article=re.compile(r'VTp\.\d{3}\.[A-Z0-9]+(?:\.[A-Z0-9]+)*',re.I)
+          def get(url):
+              r=requests.get(url,headers={'User-Agent':'Mozilla/5.0','Referer':base},timeout=(12,25));r.raise_for_status()
+              return BeautifulSoup(r.content,'html.parser')
+          pages={}
+          for category,path in categories.items():
+              soup=get(base+path)
+              for a in soup.select('a[href]'):
+                  label=' '.join(a.stripped_strings)
+                  match=article.search(label)
+                  url=urllib.parse.urljoin(base+path,a['href'])
+                  if match and url.startswith(base+path) and url.split('?')[0].endswith('.html'):
+                      pages.setdefault(url,(category,match.group(0)))
+          if len(pages)<35: raise RuntimeError(f'Only {len(pages)} product cards discovered')
+          def inspect(item):
+              url,(category,series)=item
+              soup=get(url)
+              title=soup.h1.get_text(' ',strip=True) if soup.h1 else series
+              links={}
+              for a in soup.select('a[href]'):
+                  label=' '.join(a.stripped_strings).lower()
+                  href=urllib.parse.urljoin(url,a['href'])
+                  if not href.startswith('https://valtec.ru/'): continue
+                  if re.search(r'\b(stp|step)\b',label): links.setdefault('step',href)
+                  elif 'revit' in label: links.setdefault('revit',href)
+                  elif 'габаритн' in label: links.setdefault('drawing',href)
+              variants={}
+              for tr in soup.select('tr'):
+                  cells=[x.get_text(' ',strip=True) for x in tr.find_all(['td','th'],recursive=False)]
+                  if len(cells)<2: continue
+                  sku=article.fullmatch(cells[0])
+                  if sku: variants[sku.group(0)]={'sku':sku.group(0),'size':cells[1]}
+              return {'series':series,'title':title,'category':category,'url':url,'links':links,'variants':list(variants.values())}
+          rows=[];errors=[]
+          with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+              futures={pool.submit(inspect,item):item[0] for item in pages.items()}
+              for f in concurrent.futures.as_completed(futures):
+                  try: rows.append(f.result())
+                  except Exception as e: errors.append({'url':futures[f],'error':str(e)})
+          rows.sort(key=lambda x:(x['category'],x['series']))
+          data={'manufacturer':'VALTEC','scope':'PP-R','series':rows,'errors':errors}
+          pathlib.Path('valtec-inventory').mkdir(exist_ok=True)
+          pathlib.Path('valtec-inventory/catalog.json').write_text(json.dumps(data,ensure_ascii=False,indent=2),encoding='utf-8')
+          print('SERIES',len(rows),'VARIANTS',sum(len(x['variants']) for x in rows),'STEP SERIES',sum('step' in x['links'] for x in rows),'ERRORS',len(errors))
+          for row in rows: print('CATALOG_ROW',json.dumps(row,ensure_ascii=False,separators=(',',':')))
+          for error in errors: print('CATALOG_ERROR',json.dumps(error,ensure_ascii=False))
+          if len(rows)<35: raise RuntimeError('Incomplete inventory')
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: valtec-ppr-inventory
+          path: valtec-inventory/catalog.json
