@@ -1,0 +1,72 @@
+name: Test VALTEC Revit family conversion
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/valtec-bim-probe.yml'
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Download signed converter release and official sample families
+        run: |
+          set -eu
+          mkdir -p "$RUNNER_TEMP/bim-probe/bin" "$RUNNER_TEMP/bim-probe/input" "$RUNNER_TEMP/bim-probe/output"
+          cd "$RUNNER_TEMP/bim-probe"
+          base=https://github.com/datadrivenconstruction/cad2data-Revit-IFC-DWG/releases/download/v2.0.15
+          file=DDC-RVT-Converter-2.0.15-linux-x64.tar.gz
+          curl --fail --location --max-time 120 "$base/$file" -o "$file"
+          curl --fail --location --max-time 30 "$base/SHA256SUMS.txt" -o SHA256SUMS.txt
+          curl --fail --location --max-time 30 "$base/SHA256SUMS.txt.minisig" -o SHA256SUMS.txt.minisig
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq minisign
+          minisign -Vm SHA256SUMS.txt -P RWQgfwVLd9Dhu6o4Dg2dP2dPX7gFRyIDFhK+wNpPTaqq9xGImSS1Hu9W
+          grep -F "$file" SHA256SUMS.txt | sha256sum -c -
+          tar -xzf "$file" -C bin --no-same-owner --no-same-permissions
+          python - <<'PY'
+          import requests,json,pathlib,os
+          cat=json.loads((pathlib.Path(os.environ['GITHUB_WORKSPACE'])/'cad/valtec-catalog.json').read_text())
+          for row in cat['series']:
+              if row['series'] not in ('VTp.775.0','VTp.781.0','VTp.705.0'):continue
+              url=row['links']['revit'];r=requests.get(url,headers={'User-Agent':'Mozilla/5.0','Referer':row['url']},timeout=40);r.raise_for_status()
+              if not r.content.startswith(bytes.fromhex('d0cf11e0a1b11ae1')):raise ValueError('Not a Revit compound file')
+              p=pathlib.Path('input')/(row['series']+'.rfa');p.write_bytes(r.content);print('RFA',p,len(r.content))
+          PY
+      - name: Test isolated converter
+        run: |
+          set -eu
+          cd "$RUNNER_TEMP/bim-probe"
+          tool=$(find bin -type f -name rvt-decode | head -1)
+          test -n "$tool"
+          chmod +x "$tool"
+          "$tool" --version
+          "$tool" --help | tee output/help.txt
+          for f in input/*.rfa; do
+            echo "TEST $f"
+            timeout 60 "$tool" "$f" --properties > "output/$(basename "$f").log" 2>&1 || true
+            cat "output/$(basename "$f").log" | tail -60
+          done
+          find . -path './bin' -prune -o -type f -printf '%p %s bytes\n' | head -100
+          python - <<'PY'
+          import pathlib,struct,json
+          for p in pathlib.Path('.').rglob('*.glb'):
+              if 'bin' in p.parts:continue
+              b=p.read_bytes();n,t=struct.unpack_from('<II',b,12);g=json.loads(b[20:20+n]);print('GLB_RESULT',p,len(b),'meshes',len(g.get('meshes',[])),'nodes',len(g.get('nodes',[])))
+              for a in g.get('accessors',[]):
+                  if a.get('type')=='VEC3' and 'min' in a:print('BOUNDS',a['min'],a['max'])
+          PY
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: valtec-bim-probe
+          path: |
+            ${{ runner.temp }}/bim-probe/output/
+            ${{ runner.temp }}/bim-probe/input/**/*.converted/
+            ${{ runner.temp }}/bim-probe/*.converted/
+          if-no-files-found: warn
