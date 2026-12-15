@@ -1,5 +1,8 @@
 name: Publish VALTEC models for one-tap loading
 on:
+  push:
+    paths:
+      - '.github/workflows/valtec-ppr-publish.yml'
   workflow_run:
     workflows: ["Convert VALTEC PP-R STEP library"]
     types: [completed]
@@ -18,7 +21,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   publish:
-    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    if: github.event_name == 'push' || github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -26,7 +29,7 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: valtec-ppr-models
-          run-id: ${{ github.event.workflow_run.id || inputs.source_run_id }}
+          run-id: ${{ github.event.workflow_run.id || inputs.source_run_id || '49503801474' }}
           github-token: ${{ github.token }}
           path: ${{ runner.temp }}/valtec-input
       - name: Validate catalog models and create previews
