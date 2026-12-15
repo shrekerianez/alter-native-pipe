@@ -9,7 +9,7 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
         with:
@@ -33,7 +33,7 @@ jobs:
           import requests,json,pathlib,os
           cat=json.loads((pathlib.Path(os.environ['GITHUB_WORKSPACE'])/'cad/valtec-catalog.json').read_text())
           for row in cat['series']:
-              if row['series'] not in ('VTp.775.0','VTp.781.0','VTp.705.0'):continue
+              if row['series'] not in ('VTp.775.0','VTp.781.0','VTp.705.0','VTp.704.0','VTp.790.0','VTp.716.0','VTp.731.0','VTp.751.0'):continue
               url=row['links']['revit'];r=requests.get(url,headers={'User-Agent':'Mozilla/5.0','Referer':row['url']},timeout=40);r.raise_for_status()
               if not r.content.startswith(bytes.fromhex('d0cf11e0a1b11ae1')):raise ValueError('Not a Revit compound file')
               p=pathlib.Path('input')/(row['series']+'.rfa');p.write_bytes(r.content);print('RFA',p,len(r.content))
@@ -49,12 +49,33 @@ jobs:
           "$tool" --help | tee output/help.txt
           for f in input/*.rfa; do
             echo "TEST $f"
-            timeout 60 "$tool" "$f" --properties > "output/$(basename "$f").log" 2>&1 || true
+            timeout 60 "$tool" "$f" --tessellation fine --properties --verbose > "output/$(basename "$f").log" 2>&1 || true
             cat "output/$(basename "$f").log" | tail -60
           done
           find . -path './bin' -prune -o -type f -printf '%p %s bytes\n' | head -100
           python - <<'PY'
           import pathlib,struct,json
+          import re,collections
+          for p in pathlib.Path('input').glob('*.converted/properties.jsonl'):
+              print('PROPERTY_SCAN',p)
+              found=collections.Counter()
+              examples=[]
+              def walk(x,path=''):
+                  if isinstance(x,dict):
+                      for k,v in x.items(): yield from walk(v,path+'/'+k)
+                  elif isinstance(x,list):
+                      for i,v in enumerate(x):yield from walk(v,path+'/'+str(i))
+                  elif isinstance(x,(str,int,float)):yield path,x
+              for line in p.open():
+                  try:o=json.loads(line)
+                  except Exception:continue
+                  for k,v in walk(o):
+                      if not isinstance(v,str):continue
+                      if re.search(r'VTp[.]|типоразмер|диаметр|артикул|номинальный|Family Type|Diameter|Nominal Diameter',v,re.I):
+                          key=(k,str(v)[:180])
+                          if key not in found and len(examples)<90:examples.append(key)
+                          found[key]+=1
+              for k,v in examples:print('PROPERTY_MATCH',json.dumps([k,v,found[(k,v)]],ensure_ascii=False))
           for p in pathlib.Path('.').rglob('*.glb'):
               if 'bin' in p.parts:continue
               b=p.read_bytes();n,t=struct.unpack_from('<II',b,12);g=json.loads(b[20:20+n]);print('GLB_RESULT',p,len(b),'meshes',len(g.get('meshes',[])),'nodes',len(g.get('nodes',[])))
