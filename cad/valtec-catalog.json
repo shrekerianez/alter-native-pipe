@@ -1,0 +1,2000 @@
+{
+  "manufacturer": "VALTEC",
+  "scope": "PP-R",
+  "series": [
+    {
+      "series": "VTp.714.0",
+      "title": "Вентиль полипропиленовый прямоточный. VTp.714.0",
+      "category": "Арматура",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/ventil_polipropilenovyj_pryamotochnyj_vtp7140.html",
+      "links": {
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.714.0/VTp.714.0.rfa?6b210269d0b96",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.714.0/stp.zip?6b210269d0b9f"
+      },
+      "variants": [
+        {
+          "sku": "VTp.714.0.020",
+          "size": "20 мм"
+        },
+        {
+          "sku": "VTp.714.0.025",
+          "size": "25 мм"
+        },
+        {
+          "sku": "VTp.714.0.032",
+          "size": "32 мм"
+        }
+      ]
+    },
+    {
+      "series": "VTp.716.0",
+      "title": "Клапан обратный полипропиленовый. VTp.716.0",
+      "category": "Арматура",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/klapan_obratnyj_polipropilenovyj_vtp7160.html",
+      "links": {
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.716.0/VTp.716.0.rfa?6b21026a7e86d"
+      },
+      "variants": [
+        {
+          "sku": "VTp.716.0.020",
+          "size": "20 мм"
+        },
+        {
+          "sku": "VTp.716.0.025",
+          "size": "25 мм"
+        },
+        {
+          "sku": "VTp.716.0.032",
+          "size": "32 мм"
+        }
+      ]
+    },
+    {
+      "series": "VTp.717.0",
+      "title": "Кран шаровой полипропиленовый со сгоном прямой. VTp.717.0",
+      "category": "Арматура",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_sharovoj_polipropilenovyj_pryamoj_vtp7170.html",
+      "links": {
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.717.0/VTp.717.0.rfa?6b21026a8661f",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.717.0/stp.zip?6b21026a86627"
+      },
+      "variants": [
+        {
+          "sku": "VTp.717.0.02004",
+          "size": "20 мм х 1/2\""
+        },
+        {
+          "sku": "VTp.717.0.02505",
+          "size": "25 мм х 3/4\""
+        }
+      ]
+    },
+    {
+      "series": "VTp.717.V",
+      "title": "Клапан полипропиленовый со сгоном прямой. VTp.717.V",
+      "category": "Арматура",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/klapan_polipropilenovyj_pryamoj_vtp717v.html",
+      "links": {
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.717.V/VTp.717.V.rfa?6b21026a8284a",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.717.V/stp.zip?6b21026a82855"
+      },
+      "variants": [
+        {
+          "sku": "VTp.717.V.02004",
+          "size": "20 мм х 1/2\""
+        },
+        {
+          "sku": "VTp.717.V.02505",
+          "size": "25 мм х 3/4\""
+        }
+      ]
+    },
+    {
+      "series": "VTp.718.0",
+      "title": "Кран шаровой полипропиленовый со сгоном угловой. VTp.718.0",
+      "category": "Арматура",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_sharovoj_polipropilenovyj_uglovoj_vtp7180.html",
+      "links": {
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.718.0/VTp.718.0.rfa?6b21026aca897",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.718.0/stp.zip?6b21026aca8a0"
+      },
+      "variants": [
+        {
+          "sku": "VTp.718.0.02004",
+          "size": "20 мм х 1/2\""
+        },
+        {
+          "sku": "VTp.718.0.02505",
+          "size": "25 мм х 3/4\""
+        }
+      ]
+    },
+    {
+      "series": "VTp.718.V",
+      "title": "Клапан полипропиленовый со сгоном угловой. VTp.718.V",
+      "category": "Арматура",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/klapan_polipropilenovyj_uglovoj_vtp718v.html",
+      "links": {
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.718.V/VTp.718.V.rfa?6b21026b4da34",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.718.V/stp.zip?6b21026b4da3d"
+      },
+      "variants": [
+        {
+          "sku": "VTp.718.V.02004",
+          "size": "20 мм х 1/2\""
+        },
+        {
+          "sku": "VTp.718.V.02505",
+          "size": "25 мм х 3/4\""
+        }
+      ]
+    },
+    {
+      "series": "VTp.742.0",
+      "title": "Кран шаровой латунный с переходом на полипропиленовую трубу. VTp.742.0",
+      "category": "Арматура",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_sharovoj_latunnyj_s_perehodom_na_polipropilenovuyu_trubu_vtp7420.html",
+      "links": {
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.742.0/VTp.742.0.rfa?6b21026b41126",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.742.0/stp.zip?6b21026b41132"
+      },
+      "variants": [
+        {
+          "sku": "VTp.742.0.02004",
+          "size": "20 х 1/2\""
+        },
+        {
+          "sku": "VTp.742.0.02505",
+          "size": "25 х 3/4\""
+        },
+        {
+          "sku": "VTp.742.0.03206",
+          "size": "32 х 1\""
+        },
+        {
+          "sku": "VTp.742.0.04007",
+          "size": "40 х 1 1/4\""
+        }
+      ]
+    },
+    {
+      "series": "VTp.743.0",
+      "title": "Кран шаровой полипропиленовый . VTp.743.0",
+      "category": "Арматура",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_polipropilenovyj_dlya_goryachej_vody_vtp7430.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.743.0/VTp.743.0.pdf?6b21026b498c6",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.743.0/VTp.743.0.rfa?6b21026b498ce",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.743.0/stp.zip?6b21026b498d6"
+      },
+      "variants": [
+        {
+          "sku": "VTp.743.0.020",
+          "size": "20 мм"
+        },
+        {
+          "sku": "VTp.743.0.025",
+          "size": "25 мм"
+        },
+        {
+          "sku": "VTp.743.0.032",
+          "size": "32 мм"
+        },
+        {
+          "sku": "VTp.743.0.040",
+          "size": "40 мм"
+        },
+        {
+          "sku": "VTp.743.0.050",
+          "size": "50 мм"
+        },
+        {
+          "sku": "VTp.743.0.063",
+          "size": "63 мм"
+        }
+      ]
+    },
+    {
+      "series": "VTp.744.0",
+      "title": "Кран полипропиленовый шаровой с латунной обоймой . VTp.744.0",
+      "category": "Арматура",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_polipropilenovyj_sharovoj_s_latunnoj_obojmoj.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.744.0/VTp.744.0.pdf?6b21026b4fc29",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.744.0/VTp.744.0.rfa?6b21026b4fc31",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.744.0/stp.zip?6b21026b4fc38"
+      },
+      "variants": [
+        {
+          "sku": "VTp.744.0.020",
+          "size": "20 мм"
+        },
+        {
+          "sku": "VTp.744.0.025",
+          "size": "25 мм"
+        },
+        {
+          "sku": "VTp.744.0.032",
+          "size": "32 мм"
+        }
+      ]
+    },
+    {
+      "series": "VTp.745.0",
+      "title": "Кран шаровой латунный с двумя переходами на полипропиленовую трубу. VTp.745.0",
+      "category": "Арматура",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/kran_sharovoj_latunnyj_s_dvumya_perehodami_na_polipropilenovuyu_trubu.html",
+      "links": {
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.745.0/VTp.745.0.rfa?6b21026c15441"
+      },
+      "variants": [
+        {
+          "sku": "VTp.745.0.020",
+          "size": "20 мм"
+        },
+        {
+          "sku": "VTp.745.0.025",
+          "size": "25 мм"
+        },
+        {
+          "sku": "VTp.745.0.032",
+          "size": "32 мм"
+        }
+      ]
+    },
+    {
+      "series": "VTp.781.0",
+      "title": "Коллектор полипропиленовый наборный с шаровым краном. VTp.781.0",
+      "category": "Арматура",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/trojnik_kollektornyj_polipropilenovyj_s_sharovym_kranom.html",
+      "links": {
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.781.0/VTp.781.0.rfa?6b210268bc027"
+      },
+      "variants": [
+        {
+          "sku": "VTp.781.0.04004",
+          "size": "40 мм х 1/2\""
+        },
+        {
+          "sku": "VTp.781.0.04005",
+          "size": "40 мм х 3/4\""
+        }
+      ]
+    },
+    {
+      "series": "VTp.786.0",
+      "title": "Фильтр механической очистки полипропиленовый внутренний–внутренний. VTp.786.0",
+      "category": "Арматура",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/filtr_mehanicheskoj_ochistki_polipropilenovyj_vtp7860.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.786.0/VTp.786.0.pdf?6b21026d0e8af",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.786.0/VTp.786.0.rfa?6b21026d0e8b6",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.786.0/stp.zip?6b21026d0e8bd"
+      },
+      "variants": [
+        {
+          "sku": "VTp.786.0.020",
+          "size": "20 мм"
+        },
+        {
+          "sku": "VTp.786.0.025",
+          "size": "25 мм"
+        },
+        {
+          "sku": "VTp.786.0.032",
+          "size": "32 мм"
+        }
+      ]
+    },
+    {
+      "series": "VTp.787.0",
+      "title": "Фильтр механической очистки полипропиленовый внутренний–наружный. VTp.787.0",
+      "category": "Арматура",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/armatura_dlya_polipropilenovyh_truboprovodov/filtr_mehanicheskoj_ochistki_polipropilenovyj_vtp7870.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.787.0/VTp.787.0.pdf?6b21026c17e8b",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.787.0/VTp.787.0.rfa?6b21026c17e93",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.787.0/stp.zip?6b21026c17e98"
+      },
+      "variants": [
+        {
+          "sku": "VTp.787.0.020",
+          "size": "20 мм"
+        },
+        {
+          "sku": "VTp.787.0.025",
+          "size": "25 мм"
+        },
+        {
+          "sku": "VTp.787.0.032",
+          "size": "32 мм"
+        }
+      ]
+    },
+    {
+      "series": "VTp.700.0020",
+      "title": "Труба полипропиленовая VALTEC PP-R PN25. VTp.700.0020",
+      "category": "Трубы",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_valtec_ppr_pn_20_vtp7000020.html",
+      "links": {
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.700.0020/Revit.zip?6b210260bee37"
+      },
+      "variants": [
+        {
+          "sku": "VTp.700.0020.20",
+          "size": "20 мм"
+        },
+        {
+          "sku": "VTp.700.0020.25",
+          "size": "25 мм"
+        },
+        {
+          "sku": "VTp.700.0020.32",
+          "size": "32 мм"
+        },
+        {
+          "sku": "VTp.700.0020.40",
+          "size": "40 мм"
+        },
+        {
+          "sku": "VTp.700.0020.50",
+          "size": "50 мм"
+        },
+        {
+          "sku": "VTp.700.0020.63",
+          "size": "63 мм"
+        },
+        {
+          "sku": "VTp.700.0020.75",
+          "size": "75 мм"
+        },
+        {
+          "sku": "VTp.700.0020.90",
+          "size": "90 мм"
+        },
+        {
+          "sku": "VTp.700.0020.20.02",
+          "size": "20 мм, по 2 м"
+        },
+        {
+          "sku": "VTp.700.0020.25.02",
+          "size": "25 мм, по 2 м"
+        },
+        {
+          "sku": "VTp.700.0020.32.02",
+          "size": "32 мм, по 2 м"
+        }
+      ]
+    },
+    {
+      "series": "VTp.700.AL25",
+      "title": "Труба полипропиленовая армированная алюминием PPR-ALUX PN25. VTp.700.AL25",
+      "category": "Трубы",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_alyuminiem_valtec_pp_alux_vtp700al25.html",
+      "links": {
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.700.AL25/Revit.zip?6b210260bd196"
+      },
+      "variants": [
+        {
+          "sku": "VTp.700.AL25.20",
+          "size": "20 мм"
+        },
+        {
+          "sku": "VTp.700.AL25.25",
+          "size": "25 мм"
+        },
+        {
+          "sku": "VTp.700.AL25.32",
+          "size": "32 мм"
+        },
+        {
+          "sku": "VTp.700.AL25.40",
+          "size": "40 мм"
+        },
+        {
+          "sku": "VTp.700.AL25.50",
+          "size": "50 мм"
+        },
+        {
+          "sku": "VTp.700.AL25.63",
+          "size": "63 мм"
+        },
+        {
+          "sku": "VTp.700.AL25.75",
+          "size": "75 мм"
+        },
+        {
+          "sku": "VTp.700.AL25.90",
+          "size": "90 мм"
+        },
+        {
+          "sku": "VTp.700.AL25.20.02",
+          "size": "20 мм, по 2 м"
+        },
+        {
+          "sku": "VTp.700.AL25.25.02",
+          "size": "25 мм, по 2 м"
+        },
+        {
+          "sku": "VTp.700.AL25.32.02",
+          "size": "32 мм, по 2 м"
+        }
+      ]
+    },
+    {
+      "series": "VTp.700.FB20",
+      "title": "Полипропиленовая труба, армированная стекловолокном VALTEC PP-R/FB/PP-R PN20. VTp.700.FB20",
+      "category": "Трубы",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_20_vtp700fb20.html",
+      "links": {
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.700.FB20/Revit.zip?6b210261c6d2c"
+      },
+      "variants": [
+        {
+          "sku": "VTp.700.FB20.20",
+          "size": "20 мм"
+        },
+        {
+          "sku": "VTp.700.FB20.25",
+          "size": "25 мм"
+        },
+        {
+          "sku": "VTp.700.FB20.32",
+          "size": "32 мм"
+        },
+        {
+          "sku": "VTp.700.FB20.40",
+          "size": "40 мм"
+        },
+        {
+          "sku": "VTp.700.FB20.50",
+          "size": "50 мм"
+        },
+        {
+          "sku": "VTp.700.FB20.63",
+          "size": "63 мм"
+        },
+        {
+          "sku": "VTp.700.FB20.75",
+          "size": "75 мм"
+        },
+        {
+          "sku": "VTp.700.FB20.90",
+          "size": "90 мм"
+        },
+        {
+          "sku": "VTp.700.FB20.110",
+          "size": "110 мм"
+        },
+        {
+          "sku": "VTp.700.FB20.20.02",
+          "size": "20 мм, по 2 м"
+        },
+        {
+          "sku": "VTp.700.FB20.25.02",
+          "size": "25 мм, по 2 м"
+        },
+        {
+          "sku": "VTp.700.FB20.32.02",
+          "size": "32 мм, по 2 м"
+        }
+      ]
+    },
+    {
+      "series": "VTp.700.FB25",
+      "title": "Полипропиленовая труба, армированная стекловолокном VALTEC PP-R/FB/PP-R PN25. VTp.700.FB25",
+      "category": "Трубы",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_truby/polipropilenovaya_truba_armirovannaya_steklovoloknom_valtec_pp_fiber_pn_25_vtp700fb25.html",
+      "links": {
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.700.FB25/Revit.zip?6b210261c4233"
+      },
+      "variants": [
+        {
+          "sku": "VTp.700.FB25.20",
+          "size": "20 мм"
+        },
+        {
+          "sku": "VTp.700.FB25.25",
+          "size": "25 мм"
+        },
+        {
+          "sku": "VTp.700.FB25.32",
+          "size": "32 мм"
+        },
+        {
+          "sku": "VTp.700.FB25.40",
+          "size": "40 мм"
+        },
+        {
+          "sku": "VTp.700.FB25.50",
+          "size": "50 мм"
+        },
+        {
+          "sku": "VTp.700.FB25.63",
+          "size": "63 мм"
+        },
+        {
+          "sku": "VTp.700.FB25.75",
+          "size": "75 мм"
+        },
+        {
+          "sku": "VTp.700.FB25.90",
+          "size": "90 мм"
+        }
+      ]
+    },
+    {
+      "series": "VTp.701.0",
+      "title": "Фитинг полипропиленовый с переходом на наружную резьбу. VTp.701.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_perehodom_na_narujnuyu_rezbu_vtp7010.html",
+      "links": {
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.701.0/Revit.zip?6b2102628a7e6",
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.701.0/VTp.701.0.pdf?6b2102628a7ee",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.701.0/stp.zip?6b2102628a7f5"
+      },
+      "variants": [
+        {
+          "sku": "VTp.701.0.02004",
+          "size": "20 мм х 1/2\""
+        },
+        {
+          "sku": "VTp.701.0.02005",
+          "size": "20 мм х 3/4\""
+        },
+        {
+          "sku": "VTp.701.0.02504",
+          "size": "25 мм х 1/2\""
+        },
+        {
+          "sku": "VTp.701.0.02505",
+          "size": "25 мм х 3/4\""
+        },
+        {
+          "sku": "VTp.701.0.03204",
+          "size": "32 мм x 1/2\""
+        },
+        {
+          "sku": "VTp.701.0.03205",
+          "size": "32 мм х 3/4\""
+        },
+        {
+          "sku": "VTp.701.0.03206",
+          "size": "32 мм х 1\""
+        }
+      ]
+    },
+    {
+      "series": "VTp.702.0",
+      "title": "Фитинг полипропиленовый с переходом на внутреннюю резьбу. VTp.702.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_perehodom_na_vnutrennyuyu_rezbu_vtp7020.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.702.0/VTp.702.0.pdf?6b2102619111f",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.702.0/VTp.702.0.rfa?6b21026191127",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.702.0/stp.zip?6b2102619112e"
+      },
+      "variants": [
+        {
+          "sku": "VTp.702.0.02004",
+          "size": "20 мм х 1/2\""
+        },
+        {
+          "sku": "VTp.702.0.02005",
+          "size": "20 мм х 3/4\""
+        },
+        {
+          "sku": "VTp.702.0.02504",
+          "size": "25 мм х 1/2\""
+        },
+        {
+          "sku": "VTp.702.0.02505",
+          "size": "25 мм х 3/4\""
+        },
+        {
+          "sku": "VTp.702.0.03204",
+          "size": "32 мм х 1/2\""
+        },
+        {
+          "sku": "VTp.702.0.03205",
+          "size": "32 мм х 3/4\""
+        },
+        {
+          "sku": "VTp.702.0.03206",
+          "size": "32 мм х 1\""
+        }
+      ]
+    },
+    {
+      "series": "VTp.703.0",
+      "title": "Фитинг полипропиленовый – муфта. VTp.703.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_vtp7030.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.703.0/VTp.703.0.pdf?6b21026256114",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.703.0/VTp.703.0.rfa?6b2102625611d",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.703.0/stp.zip?6b21026256125"
+      },
+      "variants": [
+        {
+          "sku": "VTp.703.0.020",
+          "size": "20 мм"
+        },
+        {
+          "sku": "VTp.703.0.025",
+          "size": "25 мм"
+        },
+        {
+          "sku": "VTp.703.0.032",
+          "size": "32 мм"
+        },
+        {
+          "sku": "VTp.703.0.040",
+          "size": "40 мм"
+        },
+        {
+          "sku": "VTp.703.0.050",
+          "size": "50 мм"
+        },
+        {
+          "sku": "VTp.703.0.063",
+          "size": "63 мм"
+        },
+        {
+          "sku": "VTp.703.0.075",
+          "size": "75 мм"
+        },
+        {
+          "sku": "VTp.703.0.090",
+          "size": "90 мм"
+        }
+      ]
+    },
+    {
+      "series": "VTp.704.0",
+      "title": "Фитинг полипропиленовый – муфта переходная внутренняя–наружная. VTp.704.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vnutrennyayanarujnaya_vtp7040.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.704.0/VTp.704.0.pdf?6b210262523fc",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.704.0/VTp.704.0.rfa?6b21026252405"
+      },
+      "variants": [
+        {
+          "sku": "VTp.704.0.025020",
+          "size": "25 x 20 мм"
+        },
+        {
+          "sku": "VTp.704.0.032020",
+          "size": "32 x 20 мм"
+        },
+        {
+          "sku": "VTp.704.0.032025",
+          "size": "32 x 25 мм"
+        },
+        {
+          "sku": "VTp.704.0.040020",
+          "size": "40 x 20 мм"
+        },
+        {
+          "sku": "VTp.704.0.040025",
+          "size": "40 x 25 мм"
+        },
+        {
+          "sku": "VTp.704.0.040032",
+          "size": "40 x 32 мм"
+        },
+        {
+          "sku": "VTp.704.0.050020",
+          "size": "50 x 20 мм"
+        },
+        {
+          "sku": "VTp.704.0.050025",
+          "size": "50 x 25 мм"
+        },
+        {
+          "sku": "VTp.704.0.050032",
+          "size": "50 x 32 мм"
+        },
+        {
+          "sku": "VTp.704.0.050040",
+          "size": "50 x 40 мм"
+        },
+        {
+          "sku": "VTp.704.0.063020",
+          "size": "63 x 20 мм"
+        },
+        {
+          "sku": "VTp.704.0.063025",
+          "size": "63 x 25 мм"
+        },
+        {
+          "sku": "VTp.704.0.063032",
+          "size": "63 x 32 мм"
+        },
+        {
+          "sku": "VTp.704.0.063040",
+          "size": "63 x 40 мм"
+        },
+        {
+          "sku": "VTp.704.0.063050",
+          "size": "63 x 50 мм"
+        },
+        {
+          "sku": "VTp.704.0.075050",
+          "size": "75 x 50 мм"
+        },
+        {
+          "sku": "VTp.704.0.075063",
+          "size": "75 x 63 мм"
+        },
+        {
+          "sku": "VTp.704.0.090063",
+          "size": "90 x 63 мм"
+        },
+        {
+          "sku": "VTp.704.0.090075",
+          "size": "90 x 75 мм"
+        },
+        {
+          "sku": "VTp.704.0.110090",
+          "size": "110 x 90 мм"
+        }
+      ]
+    },
+    {
+      "series": "VTp.705.0",
+      "title": "Фитинг полипропиленовый – муфта переходная. VTp.705.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_perehodnaya_vtp7050.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.705.0/VTp.705.0.pdf?6b2102625ce14",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.705.0/VTp.705.0.rfa?6b2102625ce1b"
+      },
+      "variants": [
+        {
+          "sku": "VTp.705.0.025020",
+          "size": "25 x 20 мм"
+        },
+        {
+          "sku": "VTp.705.0.032020",
+          "size": "32 x 20 мм"
+        },
+        {
+          "sku": "VTp.705.0.032025",
+          "size": "32 x 25 мм"
+        },
+        {
+          "sku": "VTp.705.0.040020",
+          "size": "40 x 20 мм"
+        },
+        {
+          "sku": "VTp.705.0.040025",
+          "size": "40 x 25 мм"
+        },
+        {
+          "sku": "VTp.705.0.040032",
+          "size": "40 x 32 мм"
+        },
+        {
+          "sku": "VTp.705.0.050020",
+          "size": "50 x 20 мм"
+        },
+        {
+          "sku": "VTp.705.0.050025",
+          "size": "50 x 25 мм"
+        },
+        {
+          "sku": "VTp.705.0.050032",
+          "size": "50 x 32 мм"
+        },
+        {
+          "sku": "VTp.705.0.050040",
+          "size": "50 x 40 мм"
+        },
+        {
+          "sku": "VTp.705.0.063020",
+          "size": "63 x 20 мм"
+        },
+        {
+          "sku": "VTp.705.0.063025",
+          "size": "63 x 25 мм"
+        },
+        {
+          "sku": "VTp.705.0.063032",
+          "size": "63 x 32 мм"
+        },
+        {
+          "sku": "VTp.705.0.063040",
+          "size": "63 x 40 мм"
+        },
+        {
+          "sku": "VTp.705.0.063050",
+          "size": "63 x 50 мм"
+        },
+        {
+          "sku": "VTp.705.0.075032",
+          "size": "75 x 32 мм"
+        },
+        {
+          "sku": "VTp.705.0.075040",
+          "size": "75 x 40 мм"
+        },
+        {
+          "sku": "VTp.705.0.075050",
+          "size": "75 x 50 мм"
+        },
+        {
+          "sku": "VTp.705.0.075063",
+          "size": "75 x 63 мм"
+        },
+        {
+          "sku": "VTp.705.0.090050",
+          "size": "90 x 50 мм"
+        },
+        {
+          "sku": "VTp.705.0.090063",
+          "size": "90 x 63 мм"
+        },
+        {
+          "sku": "VTp.705.0.090075",
+          "size": "90 x 75 мм"
+        }
+      ]
+    },
+    {
+      "series": "VTp.706.0",
+      "title": "Фитинг полипропиленовый под ключ с переходом на внутреннюю резьбу. VTp.706.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_pod_klyuch_s_perehodom_na_vnutrennyuyu_rezbu_vtp7060.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.706.0/VTp.706.0.pdf?6b21026422789",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.706.0/VTp.706.0.rfa?6b21026422791",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.706.0/stp.zip?6b21026422798"
+      },
+      "variants": [
+        {
+          "sku": "VTp.706.0.03206",
+          "size": "32 мм х 1\""
+        },
+        {
+          "sku": "VTp.706.0.04006",
+          "size": "40 мм x 1\""
+        },
+        {
+          "sku": "VTp.706.0.04007",
+          "size": "40 мм х 1 1/4\""
+        },
+        {
+          "sku": "VTp.706.0.05008",
+          "size": "50 мм х 1 1/2\""
+        },
+        {
+          "sku": "VTp.706.0.06309",
+          "size": "63 мм х 2\""
+        },
+        {
+          "sku": "VTp.706.0.07510",
+          "size": "75 мм x 2 1/2\""
+        },
+        {
+          "sku": "VTp.706.0.09011",
+          "size": "90 мм х 3\""
+        }
+      ]
+    },
+    {
+      "series": "VTp.707.0",
+      "title": "Фитинг полипропиленовый под ключ с переходом на наружную резьбу. VTp.707.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_pod_klyuch_s_perehodom_na_narujnuyu_rezbu_vtp7070.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.707.0/VTp.707.0.pdf?6b21026323b7d",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.707.0/VTp.707.0.rfa?6b21026323b84",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.707.0/stp.zip?6b21026323b8b"
+      },
+      "variants": [
+        {
+          "sku": "VTp.707.0.03206",
+          "size": "32 мм х 1\""
+        },
+        {
+          "sku": "VTp.707.0.04006",
+          "size": "40 мм x 1\""
+        },
+        {
+          "sku": "VTp.707.0.04007",
+          "size": "40 мм х 1 1/4\""
+        },
+        {
+          "sku": "VTp.707.0.05008",
+          "size": "50 мм х 1 1/2\""
+        },
+        {
+          "sku": "VTp.707.0.06309",
+          "size": "63 мм х 2\""
+        },
+        {
+          "sku": "VTp.707.0.07510",
+          "size": "75 мм х 2 1/2\""
+        },
+        {
+          "sku": "VTp.707.0.09011",
+          "size": "90 мм х 3\""
+        }
+      ]
+    },
+    {
+      "series": "VTp.708.0",
+      "title": "Фитинг полипропиленовый с накидной гайкой. VTp.708.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_nakidnoj_gajkoj_vtp7080.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.708.0/VTp.708.0.pdf?6b2102632354a",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.708.0/VTp.708.0.rfa?6b21026323552"
+      },
+      "variants": [
+        {
+          "sku": "VTp.708.0.02004",
+          "size": "20 мм х 1/2\""
+        },
+        {
+          "sku": "VTp.708.0.02005",
+          "size": "20 мм х 3/4\""
+        },
+        {
+          "sku": "VTp.708.0.02506",
+          "size": "25 мм х 1\""
+        },
+        {
+          "sku": "VTp.708.0.02505",
+          "size": "25 мм х 3/4\""
+        },
+        {
+          "sku": "VTp.708.0.03206",
+          "size": "32 мм x 1\""
+        }
+      ]
+    },
+    {
+      "series": "VTp.708.E",
+      "title": "Фитинг полипропиленовый с накидной гайкой для перехода на «евроконус». VTp.708.E",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_nakidnoj_gajkoj_dlya_perehoda_na_evrokonus.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.708.E/VTp.708.E.02005.pdf?6b2102631ee9f",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.708.E/VTp.708E.0.rfa?6b2102631eea6",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.708.E/stp.zip?6b2102631eeae"
+      },
+      "variants": [
+        {
+          "sku": "VTp.708.E.02005",
+          "size": "20 мм х 3/4\", «евроконус»"
+        }
+      ]
+    },
+    {
+      "series": "VTp.708.K",
+      "title": "Фитинг полипропиленовый с накидной гайкой для перехода на «конус». VTp.708.K",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_s_nakidnoj_gajkoj_dlya_perehoda_na_konus.html",
+      "links": {
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.708.K/VTp.708.K.rfa?6b2102637b6c6"
+      },
+      "variants": [
+        {
+          "sku": "VTp.708.K.02004",
+          "size": "20 мм х 1/2\", «конус»"
+        }
+      ]
+    },
+    {
+      "series": "VTp.721.0",
+      "title": "Фитинг полипропиленовый – патрубок под накидную гайку. VTp.721.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_patrubok_pod_nakidnuyu_gajku.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.721.0/VTp.721.0.pdf?6b2102640e3e9",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.721.0/VTp.721.0.rfa?6b2102640e3f0"
+      },
+      "variants": [
+        {
+          "sku": "VTp.721.0.02005",
+          "size": "20 мм x 3/4\""
+        },
+        {
+          "sku": "VTp.721.0.02506",
+          "size": "25 мм x 1\""
+        },
+        {
+          "sku": "VTp.721.0.03207",
+          "size": "32 мм x 1 1/4\""
+        }
+      ]
+    },
+    {
+      "series": "VTp.722.0",
+      "title": "Фитинг полипропиленовый – штуцер с накидной гайкой, внутренняя резьба. VTp.722.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_shtucer_s_nakidnoj_gajkoj_vnutrennyaya_rezba_vtp7220.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.722.0/VTp.722.0.pdf?6b210264254bf",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.722.0/VTp.722.0.rfa?6b210264254c7"
+      },
+      "variants": [
+        {
+          "sku": "VTp.722.0.02005",
+          "size": "20 мм х 3/4\""
+        },
+        {
+          "sku": "VTp.722.0.02506",
+          "size": "25 мм х 1\""
+        },
+        {
+          "sku": "VTp.722.0.03207",
+          "size": "32 мм х 1¼\""
+        }
+      ]
+    },
+    {
+      "series": "VTp.724.0",
+      "title": "Планка полипропиленовая с водорозетками. VTp.724.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/planka_polipropilenovaya_s_vodorozetkami.html",
+      "links": {
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.724.0/VTp.724.0.rfa?6b21026419185"
+      },
+      "variants": [
+        {
+          "sku": "VTp.724.0.02004",
+          "size": "20 мм х 1/2\""
+        },
+        {
+          "sku": "VTp.724.0.02504",
+          "size": "25 мм х 1/2\""
+        }
+      ]
+    },
+    {
+      "series": "VTp.731.0",
+      "title": "Фитинг полипропиленовый – тройник. VTp.731.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_vtp7310.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.731.0/VTp.731.0.pdf?6b210264c445c",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.731.0/VTp.731.0.rfa?6b210264c4464",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.731.0/stp.zip?6b210264c446c"
+      },
+      "variants": [
+        {
+          "sku": "VTp.731.0.020",
+          "size": "20 мм"
+        },
+        {
+          "sku": "VTp.731.0.025",
+          "size": "25 мм"
+        },
+        {
+          "sku": "VTp.731.0.032",
+          "size": "32 мм"
+        },
+        {
+          "sku": "VTp.731.0.040",
+          "size": "40 мм"
+        },
+        {
+          "sku": "VTp.731.0.050",
+          "size": "50 мм"
+        },
+        {
+          "sku": "VTp.731.0.063",
+          "size": "63 мм"
+        },
+        {
+          "sku": "VTp.731.0.075",
+          "size": "75 мм"
+        },
+        {
+          "sku": "VTp.731.0.090",
+          "size": "90 мм"
+        }
+      ]
+    },
+    {
+      "series": "VTp.732.0",
+      "title": "Фитинг полипропиленовый – тройник с переходом на внутреннюю резьбу. VTp.732.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7320.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.732.0/VTp.732.0.pdf?6b210265c7828",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.732.0/VTp.732.0.rfa?6b210265c7830",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.732.0/stp.zip?6b210265c7837"
+      },
+      "variants": [
+        {
+          "sku": "VTp.732.0.02004",
+          "size": "20 мм х 1/2\""
+        },
+        {
+          "sku": "VTp.732.0.02005",
+          "size": "20 мм х 3/4\""
+        },
+        {
+          "sku": "VTp.732.0.02504",
+          "size": "25 мм х 1/2\""
+        },
+        {
+          "sku": "VTp.732.0.02505",
+          "size": "25 мм х 3/4\""
+        },
+        {
+          "sku": "VTp.732.0.03204",
+          "size": "32 мм х 1/2\""
+        },
+        {
+          "sku": "VTp.732.0.03205",
+          "size": "32 мм х 3/4\""
+        },
+        {
+          "sku": "VTp.732.0.03206",
+          "size": "32 мм х 1\""
+        },
+        {
+          "sku": "VTp.732.0.04006",
+          "size": "40 мм х 1\""
+        }
+      ]
+    },
+    {
+      "series": "VTp.733.0",
+      "title": "Фитинг полипропиленовый – тройник с переходом на наружную резьбу. VTp.733.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_s_perehodom_na_narujnuyu_rezbu_vtp7330.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.733.0/VTp.733.0.pdf?6b210264cbfef",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.733.0/VTp.733.0.rfa?6b210264cbff6",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.733.0/stp.zip?6b210264cbffd"
+      },
+      "variants": [
+        {
+          "sku": "VTp.733.0.02004",
+          "size": "20 мм х 1/2\""
+        },
+        {
+          "sku": "VTp.733.0.02005",
+          "size": "20 мм х 3/4\""
+        },
+        {
+          "sku": "VTp.733.0.02504",
+          "size": "25 мм х 1/2\""
+        },
+        {
+          "sku": "VTp.733.0.02505",
+          "size": "25 мм х 3/4\""
+        },
+        {
+          "sku": "VTp.733.0.03204",
+          "size": "32 мм х 1/2\""
+        },
+        {
+          "sku": "VTp.733.0.03205",
+          "size": "32 мм х 3/4\""
+        },
+        {
+          "sku": "VTp.733.0.03206",
+          "size": "32 мм х 1\""
+        },
+        {
+          "sku": "VTp.733.0.04006",
+          "size": "40 мм х 1\""
+        }
+      ]
+    },
+    {
+      "series": "VTp.734.0",
+      "title": "Фитинг полипропиленовый – тройник коллекторный. VTp.734.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_kollektornyj_vtp7340.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.734.0/VTp.734.0.pdf?6b210264cb39e",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.734.0/VTp.734.0.rfa?6b210264cb3a6",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.734.0/stp.zip?6b210264cb3ae"
+      },
+      "variants": [
+        {
+          "sku": "VTp.734.0.04004",
+          "size": "40 мм x 1/2\""
+        },
+        {
+          "sku": "VTp.734.0.04005",
+          "size": "40 мм x 3/4\""
+        }
+      ]
+    },
+    {
+      "series": "VTp.735.0",
+      "title": "Фитинг полипропиленовый – тройник переходной. VTp.735.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_perehodnoj_vtp7350.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.735.0/VTp.735.0.pdf?6b21026589b02",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.735.0/VTp.735.0.rfa?6b21026589b0a",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.735.0/stp.zip?6b21026589b11"
+      },
+      "variants": [
+        {
+          "sku": "VTp.735.0.025020020",
+          "size": "25 x 20 x 20 мм"
+        },
+        {
+          "sku": "VTp.735.0.025020025",
+          "size": "25 x 20 x 25 мм"
+        },
+        {
+          "sku": "VTp.735.0.032020020",
+          "size": "32 x 20 x 20 мм"
+        },
+        {
+          "sku": "VTp.735.0.032025025",
+          "size": "32 x 25 x 25 мм"
+        },
+        {
+          "sku": "VTp.735.0.032020025",
+          "size": "32 x 20 x 25 мм"
+        },
+        {
+          "sku": "VTp.735.0.032020032",
+          "size": "32 x 20 x 32 мм"
+        },
+        {
+          "sku": "VTp.735.0.032025032",
+          "size": "32 x 25 x 32 мм"
+        },
+        {
+          "sku": "VTp.735.0.032025020",
+          "size": "32 x 25 x 20 мм"
+        },
+        {
+          "sku": "VTp.735.0.040020040",
+          "size": "40 x 20 x 40 мм"
+        },
+        {
+          "sku": "VTp.735.0.040025040",
+          "size": "40 x 25 x 40 мм"
+        },
+        {
+          "sku": "VTp.735.0.040032040",
+          "size": "40 x 32 x 40 мм"
+        },
+        {
+          "sku": "VTp.735.0.050020050",
+          "size": "50 x 20 x 50 мм"
+        },
+        {
+          "sku": "VTp.735.0.050025050",
+          "size": "50 x 25 x 50 мм"
+        },
+        {
+          "sku": "VTp.735.0.050032050",
+          "size": "50 x 32 x 50 мм"
+        },
+        {
+          "sku": "VTp.735.0.050040050",
+          "size": "50 x 40 x 50 мм"
+        },
+        {
+          "sku": "VTp.735.0.063020063",
+          "size": "63 x 20 x 63 мм"
+        },
+        {
+          "sku": "VTp.735.0.063025063",
+          "size": "63 x 25 x 63 мм"
+        },
+        {
+          "sku": "VTp.735.0.063032063",
+          "size": "63 x 32 x 63 мм"
+        },
+        {
+          "sku": "VTp.735.0.063040063",
+          "size": "63 x 40 x 63 мм"
+        },
+        {
+          "sku": "VTp.735.0.063050063",
+          "size": "63 x 50 x 63 мм"
+        },
+        {
+          "sku": "VTp.735.0.075040075",
+          "size": "75 x 40 x 75 мм"
+        },
+        {
+          "sku": "VTp.735.0.075050075",
+          "size": "75 x 50 x 75 мм"
+        },
+        {
+          "sku": "VTp.735.0.075063075",
+          "size": "75 x 63 x 75 мм"
+        },
+        {
+          "sku": "VTp.735.0.110090110",
+          "size": "110 x 90 x 110 мм"
+        }
+      ]
+    },
+    {
+      "series": "VTp.738.0",
+      "title": "Фитинг полипропиленовый – тройник двухплоскостной. VTp.738.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_trojnik_dvuhploskostnoj_vtp7380.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.738.0/VTp.738.0.pdf?6b210265880df",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.738.0/VTp.738.0.rfa?6b210265880e7",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.738.0/stp.zip?6b210265880ee"
+      },
+      "variants": [
+        {
+          "sku": "VTp.738.0.020",
+          "size": "20 мм"
+        },
+        {
+          "sku": "VTp.738.0.025",
+          "size": "25 мм"
+        },
+        {
+          "sku": "VTp.738.0.032",
+          "size": "32 мм"
+        }
+      ]
+    },
+    {
+      "series": "VTp.741.0",
+      "title": "Фитинг полипропиленовый – крестовина. VTp.741.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_krestovina_vtp7410.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.741.0/VTp.741.0.pdf?6b21026585ebf",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.741.0/VTp.741.0.rfa?6b21026585ec6",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.741.0/stp.zip?6b21026585ecd"
+      },
+      "variants": [
+        {
+          "sku": "VTp.741.0.020",
+          "size": "20 мм"
+        },
+        {
+          "sku": "VTp.741.0.025",
+          "size": "25 мм"
+        },
+        {
+          "sku": "VTp.741.0.032",
+          "size": "32 мм"
+        },
+        {
+          "sku": "VTp.741.0.040",
+          "size": "40 мм"
+        },
+        {
+          "sku": "VTp.741.0.050",
+          "size": "50 мм"
+        }
+      ]
+    },
+    {
+      "series": "VTp.751.0",
+      "title": "Фитинг полипропиленовый – угольник. VTp.751.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_vtp7510.html",
+      "links": {
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.751.0/VALTEC_VTp.751(759)_Угольник.rfa?6b21026650045",
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.751.0/VTp.751.0.pdf?6b2102665005c",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.751.0/stp.zip?6b21026650064"
+      },
+      "variants": [
+        {
+          "sku": "VTp.751.0.020",
+          "size": "20 мм"
+        },
+        {
+          "sku": "VTp.751.0.025",
+          "size": "25 мм"
+        },
+        {
+          "sku": "VTp.751.0.032",
+          "size": "32 мм"
+        },
+        {
+          "sku": "VTp.751.0.040",
+          "size": "40 мм"
+        },
+        {
+          "sku": "VTp.751.0.050",
+          "size": "50 мм"
+        },
+        {
+          "sku": "VTp.751.0.063",
+          "size": "63 мм"
+        },
+        {
+          "sku": "VTp.751.0.075",
+          "size": "75 мм"
+        },
+        {
+          "sku": "VTp.751.0.090",
+          "size": "90 мм"
+        }
+      ]
+    },
+    {
+      "series": "VTp.752.0",
+      "title": "Фитинг полипропиленовый – угольник с переходом на внутреннюю резьбу. VTp.752.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_s_perehodom_na_vnutrennyuyu_rezbu_vtp7520.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.752.0/VTp.752.0.pdf?6b2102664fe78",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.752.0/VTp.752.0.rfa?6b2102664fe80",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.752.0/stp.zip?6b2102664fe88"
+      },
+      "variants": [
+        {
+          "sku": "VTp.752.0.02004",
+          "size": "20 мм х 1/2\""
+        },
+        {
+          "sku": "VTp.752.0.02005",
+          "size": "20 мм х 3/4\""
+        },
+        {
+          "sku": "VTp.752.0.02504",
+          "size": "25 мм х 1/2\""
+        },
+        {
+          "sku": "VTp.752.0.02505",
+          "size": "25 мм х 3/4\""
+        },
+        {
+          "sku": "VTp.752.0.03205",
+          "size": "32 мм х 3/4\""
+        },
+        {
+          "sku": "VTp.752.0.03206",
+          "size": "32 мм х 1\""
+        },
+        {
+          "sku": "VTp.752.0.04006",
+          "size": "40 мм х 1\""
+        }
+      ]
+    },
+    {
+      "series": "VTp.753.0",
+      "title": "Фитинг полипропиленовый – угольник с переходом на наружную резьбу. VTp.753.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_s_perehodom_na_narujnuyu_rezbu_vtp7530.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.753.0/VTp.753.0.pdf?6b2102674d09c",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.753.0/VTp.753.0.rfa?6b2102674d0a3",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.753.0/stp.zip?6b2102674d0ab"
+      },
+      "variants": [
+        {
+          "sku": "VTp.753.0.02004",
+          "size": "20 мм х 1/2\""
+        },
+        {
+          "sku": "VTp.753.0.02005",
+          "size": "20 мм х 3/4\""
+        },
+        {
+          "sku": "VTp.753.0.02504",
+          "size": "25 мм х 1/2\""
+        },
+        {
+          "sku": "VTp.753.0.02505",
+          "size": "25 мм х 3/4\""
+        },
+        {
+          "sku": "VTp.753.0.03205",
+          "size": "32 мм х 3/4\""
+        },
+        {
+          "sku": "VTp.753.0.03206",
+          "size": "32 мм х 1\""
+        },
+        {
+          "sku": "VTp.753.0.04006",
+          "size": "40 мм х 1\""
+        }
+      ]
+    },
+    {
+      "series": "VTp.754.0",
+      "title": "Фитинг полипропиленовый – водорозетка с внутренней резьбой. VTp.754.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_vodorozetka_s_vnutrennej_rezboj_vtp7540.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.754.0/VTp.754.0.pdf?6b21026647df6",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.754.0/VTp.754.0.rfa?6b21026647dfd",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.754.0/stp.zip?6b21026647e04"
+      },
+      "variants": [
+        {
+          "sku": "VTp.754.0.02004",
+          "size": "20 мм х 1/2\""
+        },
+        {
+          "sku": "VTp.754.0.02504",
+          "size": "25 мм х 1/2\""
+        }
+      ]
+    },
+    {
+      "series": "VTp.755.0",
+      "title": "Фитинг полипропиленовый – водорозетка с наружной резьбой.. VTp.755.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_vodorozetka_s_narujnoj_rezboj_vtp7550.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.755.0/VTp.755.0.pdf?6b21026718ac4",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.755.0/VTp.755.0.rfa?6b21026718acc",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.755.0/stp.zip?6b21026718ad4"
+      },
+      "variants": [
+        {
+          "sku": "VTp.755.0.02004",
+          "size": "20 мм х 1/2\""
+        },
+        {
+          "sku": "VTp.755.0.02504",
+          "size": "25 мм х 1/2\""
+        }
+      ]
+    },
+    {
+      "series": "VTp.758.0",
+      "title": "Фитинг полипропиленовый – угольник с накидной гайкой. VTp.758.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_s_nakidnoj_gajkoj_vtp7580.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.758.0/VTp.758.0.pdf?6b2102671d190",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.758.0/VTp.758.0.rfa?6b2102671d197",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.758.0/stp.zip?6b2102671d19f"
+      },
+      "variants": [
+        {
+          "sku": "VTp.758.0.02004",
+          "size": "20 мм х 1/2\""
+        },
+        {
+          "sku": "VTp.758.0.02005",
+          "size": "20 мм х 3/4\""
+        },
+        {
+          "sku": "VTp.758.0.02505",
+          "size": "25 мм х 3/4\""
+        },
+        {
+          "sku": "VTp.758.0.02506",
+          "size": "25 мм х 1\""
+        }
+      ]
+    },
+    {
+      "series": "VTp.759.0",
+      "title": "Фитинг полипропиленовый – угольник на 45°. VTp.759.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_ugolnik_na_45_vtp7590.html",
+      "links": {
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.759.0/VALTEC_VTp.751(759)_Угольник.rfa?6b2102671bdd7",
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.759.0/VTp.759.0.pdf?6b2102671bddf",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.759.0/stp.zip?6b2102671bde7"
+      },
+      "variants": [
+        {
+          "sku": "VTp.759.0.020",
+          "size": "20 мм"
+        },
+        {
+          "sku": "VTp.759.0.025",
+          "size": "25 мм"
+        },
+        {
+          "sku": "VTp.759.0.032",
+          "size": "32 мм"
+        },
+        {
+          "sku": "VTp.759.0.040",
+          "size": "40 мм"
+        },
+        {
+          "sku": "VTp.759.0.050",
+          "size": "50 мм"
+        },
+        {
+          "sku": "VTp.759.0.063",
+          "size": "63 мм"
+        }
+      ]
+    },
+    {
+      "series": "VTp.761.0",
+      "title": "Фитинг разъемный полипропиленовый с переходом на наружную резьбу. VTp.761.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_razemnyj_polipropilenovyj_s_perehodom_na_narujnuyu_rezbu.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.761.0/VTp.761.0.pdf?6b210268d9059",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.761.0/VTp.761.0.rfa?6b210268d9060",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.761.0/stp.zip?6b210268d9067"
+      },
+      "variants": [
+        {
+          "sku": "VTp.761.0.02004",
+          "size": "20 мм х 1/2\""
+        },
+        {
+          "sku": "VTp.761.0.02005",
+          "size": "20 мм х 3/4\""
+        },
+        {
+          "sku": "VTp.761.0.02006",
+          "size": "20 мм х 1\""
+        },
+        {
+          "sku": "VTp.761.0.02505",
+          "size": "25 мм х 3/4\""
+        },
+        {
+          "sku": "VTp.761.0.02506",
+          "size": "25 мм х 1\""
+        },
+        {
+          "sku": "VTp.761.0.03206",
+          "size": "32 мм х 1\""
+        },
+        {
+          "sku": "VTp.761.0.04006",
+          "size": "40 мм х 1\""
+        },
+        {
+          "sku": "VTp.761.0.04007",
+          "size": "40 мм х 1 1/4\""
+        },
+        {
+          "sku": "VTp.761.0.05008",
+          "size": "50 мм x 1 1/2\""
+        },
+        {
+          "sku": "VTp.761.0.06309",
+          "size": "63 мм х 2\""
+        }
+      ]
+    },
+    {
+      "series": "VTp.762.0",
+      "title": "Фитинг разъемный полипропиленовый с переходом на внутреннюю резьбу. VTp.762.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_razemnyj_polipropilenovyj_s_perehodom_na_vnutrennyuyu_rezbu.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.762.0/VTp.762.0.pdf?6b210267d8cad",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.762.0/VTp.762.0.rfa?6b210267d8cb4",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.762.0/stp.zip?6b210267d8cbc"
+      },
+      "variants": [
+        {
+          "sku": "VTp.762.0.02004",
+          "size": "20 мм х 1/2\""
+        },
+        {
+          "sku": "VTp.762.0.02005",
+          "size": "20 мм х 3/4\""
+        },
+        {
+          "sku": "VTp.762.0.02006",
+          "size": "20 мм х 1\""
+        },
+        {
+          "sku": "VTp.762.0.02505",
+          "size": "25 мм х 3/4\""
+        },
+        {
+          "sku": "VTp.762.0.02506",
+          "size": "25 мм х 1\""
+        },
+        {
+          "sku": "VTp.762.0.03206",
+          "size": "32 мм х 1\""
+        },
+        {
+          "sku": "VTp.762.0.04006",
+          "size": "40 мм x 1\""
+        },
+        {
+          "sku": "VTp.762.0.04007",
+          "size": "40 мм x 1 1/4\""
+        },
+        {
+          "sku": "VTp.762.0.04008",
+          "size": "40 мм х 1 1/2\""
+        },
+        {
+          "sku": "VTp.762.0.05008",
+          "size": "50 мм x 1 1/2\""
+        },
+        {
+          "sku": "VTp.762.0.06309",
+          "size": "63 мм х 2\""
+        }
+      ]
+    },
+    {
+      "series": "VTp.763.0",
+      "title": "Фитинг полипропиленовый – муфта разъемная. VTp.763.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_mufta_razemnaya_vtp7630.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.763.0/VTp.763.0.pdf?6b210267dc7ea",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.763.0/VTp.763.0.rfa?6b210267dc7f2"
+      },
+      "variants": [
+        {
+          "sku": "VTp.763.0.020",
+          "size": "20 мм"
+        },
+        {
+          "sku": "VTp.763.0.025",
+          "size": "25 мм"
+        },
+        {
+          "sku": "VTp.763.0.032",
+          "size": "32 мм"
+        },
+        {
+          "sku": "VTp.763.0.040",
+          "size": "40 мм"
+        },
+        {
+          "sku": "VTp.763.0.050",
+          "size": "50 мм"
+        },
+        {
+          "sku": "VTp.763.0.063",
+          "size": "63 мм"
+        },
+        {
+          "sku": "VTp.763.0.075",
+          "size": "75 мм"
+        }
+      ]
+    },
+    {
+      "series": "VTp.775.0",
+      "title": "Фитинг полипропиленовый – крестовина компланарная . VTp.775.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_krestovina_komplanarnaya.html",
+      "links": {
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.775.0/VTp.775.0.rfa?6b210267dd6a4"
+      },
+      "variants": [
+        {
+          "sku": "VTp.775.0.020",
+          "size": "20 мм"
+        }
+      ]
+    },
+    {
+      "series": "VTp.776.L",
+      "title": "Обвод полипропиленовый с муфтами (длинный). VTp.776.L",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/obvod_polipropilenovyj_s_muftami_dlinnyj_vtp776l.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.776.L/VTp.776.L.pdf?6b2102684147c",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.776.L/VTp.776.L.rfa?6b21026841483",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.776.L/stp.zip?6b2102684148a"
+      },
+      "variants": [
+        {
+          "sku": "VTp.776.L.020",
+          "size": "20 мм"
+        },
+        {
+          "sku": "VTp.776.L.025",
+          "size": "25 мм"
+        }
+      ]
+    },
+    {
+      "series": "VTp.776.S",
+      "title": "Обвод полипропиленовый с муфтами (короткий). VTp.776.S",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/obvod_polipropilenovyj_s_muftami_korotkij_vtp776s.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.776.S/VTp.776.S.pdf?6b2102689d3a4",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.776.S/VTp.776.S.rfa?6b2102689d3ad",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.776.S/stp.zip?6b2102689d3b6"
+      },
+      "variants": [
+        {
+          "sku": "VTp.776.S.020",
+          "size": "20 мм"
+        },
+        {
+          "sku": "VTp.776.S.025",
+          "size": "25 мм"
+        }
+      ]
+    },
+    {
+      "series": "VTp.778.0",
+      "title": "Фитинг полипропиленовый – крестовина двухплоскостная. VTp.778.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/fiting_polipropilenovyj_krestovina_dvuhploskostnaya_vtp7780.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.778.0/VTp.778.0.pdf?6b2102689dc8d",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.778.0/VTp.778.0.rfa?6b2102689dc95"
+      },
+      "variants": [
+        {
+          "sku": "VTp.778.0.020",
+          "size": "20 мм"
+        },
+        {
+          "sku": "VTp.778.0.025",
+          "size": "25 мм"
+        },
+        {
+          "sku": "VTp.778.0.032",
+          "size": "32 мм"
+        }
+      ]
+    },
+    {
+      "series": "VTp.790.0",
+      "title": "Заглушка полипропиленовая. VTp.790.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/zaglushka_polipropilenovaya_vtp7900.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.790.0/VTp.790.0.pdf?6b2102696e65b",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.790.0/VTp.790.0.rfa?6b2102696e663"
+      },
+      "variants": [
+        {
+          "sku": "VTp.790.0.020",
+          "size": "20 мм"
+        },
+        {
+          "sku": "VTp.790.0.025",
+          "size": "25 мм"
+        },
+        {
+          "sku": "VTp.790.0.032",
+          "size": "32 мм"
+        },
+        {
+          "sku": "VTp.790.0.040",
+          "size": "40 мм"
+        },
+        {
+          "sku": "VTp.790.0.050",
+          "size": "50 мм"
+        },
+        {
+          "sku": "VTp.790.0.063",
+          "size": "63 мм"
+        },
+        {
+          "sku": "VTp.790.0.110",
+          "size": "110 мм"
+        }
+      ]
+    },
+    {
+      "series": "VTp.791.0",
+      "title": "Пробка полипропиленовая с резьбой. VTp.791.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/probka_polipropilenovaya_s_rezboj_vtp7910.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.791.0/VTp.791.0.pdf?6b2102696eeb7",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.791.0/VTp.791.0.rfa?6b2102696eebe"
+      },
+      "variants": [
+        {
+          "sku": "VTp.791.0.04",
+          "size": "1/2\""
+        },
+        {
+          "sku": "VTp.791.0.05",
+          "size": "3/4\""
+        },
+        {
+          "sku": "VTp.791.0.06",
+          "size": "1\""
+        }
+      ]
+    },
+    {
+      "series": "VTp.792.M",
+      "title": "Комплект пробок полипропиленовых с резьбой длинных. VTp.792.M",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/komplekt_probok_polipropilenovyh_s_rezboj_dlinnyh.html",
+      "links": {
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.792.M/VTp.792.M.rfa?6b21026a6ba93"
+      },
+      "variants": [
+        {
+          "sku": "VTp.792.M.04",
+          "size": "1/2\""
+        }
+      ]
+    },
+    {
+      "series": "VTp.792.M.04R",
+      "title": "Комплект пробок полипропиленовых с резьбой. VTp.792.M.04R",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/komplekt_probok_polipropilenovyh_s_rezboj_vtp792m04r.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.792.M.04R/VTp.792.M.04R.pdf?6b2102696813d"
+      },
+      "variants": [
+        {
+          "sku": "VTp.792.M.04R",
+          "size": "1/2\""
+        }
+      ]
+    },
+    {
+      "series": "VTp.793.0",
+      "title": "Обвод полипропиленовый. VTp.793.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/obvod_polipropilenovyj_vtp7930.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.793.0/VTp.793.0.pdf?6b210269c3a92",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.793.0/VTp.793.0.rfa?6b210269c3a99",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.793.0/stp.zip?6b210269c3aa0"
+      },
+      "variants": [
+        {
+          "sku": "VTp.793.0.020",
+          "size": "20 мм"
+        },
+        {
+          "sku": "VTp.793.0.025",
+          "size": "25 мм"
+        },
+        {
+          "sku": "VTp.793.0.032",
+          "size": "32 мм"
+        },
+        {
+          "sku": "VTp.793.0.040",
+          "size": "40 мм"
+        }
+      ]
+    },
+    {
+      "series": "VTp.794.0",
+      "title": "Компенсатор полипропиленовый. VTp.794.0",
+      "category": "Фитинги",
+      "url": "https://valtec.ru/catalog/sistemy_polipropilenovyh_truboprovodov/polipropilenovye_fitingi/kompensator_polipropilenovyj_vtp7940.html",
+      "links": {
+        "drawing": "https://valtec.ru/document/technical/drawing/VTp.794.0/VTp.794.0.pdf?6b210269d203c",
+        "revit": "https://valtec.ru/document/technical/drawing/VTp.794.0/VTp.794.0.rfa?6b210269d2044",
+        "step": "https://valtec.ru/document/technical/drawing/VTp.794.0/stp.zip?6b210269d204c"
+      },
+      "variants": [
+        {
+          "sku": "VTp.794.0.020",
+          "size": "20 мм"
+        },
+        {
+          "sku": "VTp.794.0.025",
+          "size": "25 мм"
+        },
+        {
+          "sku": "VTp.794.0.032",
+          "size": "32 мм"
+        },
+        {
+          "sku": "VTp.794.0.040",
+          "size": "40 мм"
+        }
+      ]
+    }
+  ]
+}
